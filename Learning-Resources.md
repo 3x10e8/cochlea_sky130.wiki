@@ -1,4 +1,4 @@
-Making this cochlea has been a learning excercise, and here we collect resources that helped us figure out each stage.
+Making this cochlea has been a learning exercise, and here we collect resources that helped us figure out each stage.
 
 | Component  | Video | Documentation |
 | ------------- | ------------- | ------------- |
