@@ -1,8 +1,14 @@
-Cheat sheet of Magic commands used in Brad Minch's tutorial:<br>
+# Fingering a transistor
+Shanthi Pavan <br>
+[<img src="https://img.youtube.com/vi/crD-yfR4XaE/0.jpg" width=200>](https://www.youtube.com/watch?v=crD-yfR4XaE?t=1018)
+
+# Magic commands
+Cheat sheet of commands used in Brad Minch's tutorial:<br>
 [<img src="https://img.youtube.com/vi/RPppaGdjbj0/0.jpg" width=200>](https://www.youtube.com/watch?v=RPppaGdjbj0)
-| | | 
+|Command|Description| 
 |---|---|
-|left click (lower left corner) | right click (upper right corner) |
+|left click| lower left corner | 
+|right click | upper right corner |
 |b|box dimensions macro, can also enter :box |
 |:grid 0.05um 0.05um| |
 |:grid | turns grid lines off) |
