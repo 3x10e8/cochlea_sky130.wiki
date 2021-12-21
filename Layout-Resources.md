@@ -1,5 +1,5 @@
 # Fingering a transistor
-Shanthi Pavan <br>
+Shanthi Pavan: Noise in Cascodes, Layout Considerations and Multi-finger Transistors <br>
 [<img src="https://img.youtube.com/vi/crD-yfR4XaE/0.jpg" width=200>](https://www.youtube.com/watch?v=crD-yfR4XaE?t=1018)
 
 # Magic commands
