@@ -1,1 +1,0 @@
-8th-Order, Lowpass, Switched-Capacitor Filters: [MAX291-296](https://datasheets.maximintegrated.com/en/ds/MAX291-MAX296.pdf)
